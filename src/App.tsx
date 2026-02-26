@@ -1,35 +1,28 @@
-import { useState } from 'react'
-import reactLogo from './assets/react.svg'
-import viteLogo from '/vite.svg'
+import { AllowanceCard } from './AllowanceCard'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
-  
-
   return (
-    <>
-      <div>
-        <a href="https://vitejs.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
-      </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.tsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
-    </>
+    <div style={{ padding: '2rem', display: 'flex', gap: '1.5rem', flexWrap: 'wrap' }}>
+      {/* With buckets: total = accrued + sum of bucket totals */}
+      <AllowanceCard
+        name="Monthly Budget"
+        allowance={500}
+        accrued={125}
+        buckets={[
+          { id: '1', name: 'Groceries', total: 300 },
+          { id: '2', name: 'Entertainment', total: 80 },
+          { id: '3', name: 'Transport', total: 45 },
+        ]}
+      />
+
+      {/* Without buckets: total = accrued + allowance */}
+      <AllowanceCard
+        name="Savings"
+        allowance={200}
+        accrued={50}
+      />
+    </div>
   )
 }
 

@@ -1,0 +1,65 @@
+.allowance-card {
+  background: #1a1a2e;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 1.5rem;
+  min-width: 280px;
+  max-width: 360px;
+  color: #eee;
+  font-family: inherit;
+}
+
+.allowance-card__name {
+  margin: 0 0 0.75rem;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #aaa;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.allowance-card__total {
+  font-size: 2.25rem;
+  font-weight: 700;
+  color: #fff;
+  line-height: 1.1;
+}
+
+.allowance-card__period {
+  font-size: 0.9rem;
+  color: #888;
+  margin-top: 0.25rem;
+  margin-bottom: 1.25rem;
+}
+
+.allowance-card__buckets {
+  border-top: 1px solid #333;
+  padding-top: 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+}
+
+.allowance-card__bucket {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+  color: #ccc;
+}
+
+.allowance-card__bucket--sum {
+  border-top: 1px solid #444;
+  padding-top: 0.4rem;
+  margin-top: 0.2rem;
+  font-weight: 600;
+  color: #eee;
+}
+
+.allowance-card__allowance-row {
+  display: flex;
+  justify-content: space-between;
+  border-top: 1px solid #333;
+  padding-top: 0.75rem;
+  font-size: 0.9rem;
+  color: #888;
+}
